@@ -1,0 +1,16 @@
+@font-face {
+  font-family: "Proxima";
+  src: url("./FontsFree-Net-ProximaNova-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: "Proxima", sans-serif;
+  background-image: url("./images/bg-intro-desktop.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  background-color: #FF7978;
+}
